@@ -43,7 +43,6 @@ public class LoginTest2 extends BaseTest {
 	@Test
 	public void loginTest3() {
 		LoginPage loginpage = new LoginPage(page);
-//		HomePage homepage = new HomePage(page);
 
 		test.info("Navigating to login page");
 		page.navigate("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
@@ -58,7 +57,6 @@ public class LoginTest2 extends BaseTest {
 		loginpage.clickLoginButton();
 		
 		test.info("checking homepage");
-//		homepage.clickTimeLink();
 		
 		test.info("all steps completed");
 	}
